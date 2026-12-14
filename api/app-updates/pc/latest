@@ -1,0 +1,17 @@
+{
+  "app": "qube-pos",
+  "channel": "pc",
+  "version": "1.13.0",
+  "notes": "Demo mode (a sample shop to show the program) and updates from Qube's own update site.",
+  "published_at": "2026-12-14T19:24:43.703Z",
+  "patch": {
+    "base": 1,
+    "file": "qube-pos-pc-1.13.0.ainpack",
+    "size": 2211503,
+    "sha256": "162a6c2e881bf7acd922ebe58ab0cdf5fadbff22bb379c4b5c140f05e74d94a4"
+  },
+  "files": [
+    "qube-pos-pc-1.13.0.ainpack"
+  ],
+  "signature": "XFESnqxv7mr/MI8Co0GnBhesOMQU5LgAKOVIeVNTwz9RZAKHJedMhxnUWgwtqN6U7WfWGs7V4o6Va+jhCDvp2w=="
+}
