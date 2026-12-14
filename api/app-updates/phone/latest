@@ -1,0 +1,24 @@
+{
+  "app": "qube-pos",
+  "channel": "phone",
+  "version": "1.16.0",
+  "notes": "Qube POS phone app 1.0.1: updates from Qube's own update site.",
+  "published_at": "2026-12-14T19:30:07.652Z",
+  "min_native": 2,
+  "bundle": {
+    "file": "qube-pos-phone-1.16.0.ainpack",
+    "size": 1225711,
+    "sha256": "4279fda0d9601f0a72c88b8aa5e113cffd07550e8a3eb85c56a4c6d12fbabfcb"
+  },
+  "apk": {
+    "file": "QubePOS-Phone-1.0.1.apk",
+    "size": 15243065,
+    "sha256": "71610688d566a44e861ff560d190ea66abd114789412f3f506f34b17b0c15fb7",
+    "version_code": 2
+  },
+  "files": [
+    "qube-pos-phone-1.16.0.ainpack",
+    "QubePOS-Phone-1.0.1.apk"
+  ],
+  "signature": "rh4S+iAQDnvMS9xKUBCKB1/mmnbrNCgNQAUAZVFZTm/e7otg9kpRp7YS5/HiKWVXJv2yv/nDQdhJbRvpdZhQ1A=="
+}
